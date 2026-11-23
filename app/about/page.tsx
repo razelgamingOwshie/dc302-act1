@@ -8,7 +8,7 @@ export default function AboutPage() {
         I am Razelle V. Bustalinio, a student learning web development with Next.js.
       </p>
       <p className="mt-2">
-        I enjoy building projects and exploring new technologies.
+        I love watching bl, anime and k-drama.
       </p>
     </main>
   );
