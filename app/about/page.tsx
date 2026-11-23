@@ -5,7 +5,7 @@ export default function AboutPage() {
         About
       </h1>
       <p className="mt-2">
-        I am Mae Sam Corage, a student learning web development with Next.js.
+        I am Razelle V. Bustalinio, a student learning web development with Next.js.
       </p>
       <p className="mt-2">
         I enjoy building projects and exploring new technologies.
