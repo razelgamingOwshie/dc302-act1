@@ -48,3 +48,15 @@ In Next.js 16, `params` is a Promise, so you must `await params` to get the actu
 **Why must error.tsx start with "use client"?**
 
 `error.tsx` is an error boundary that handles runtime errors and provides interactive recovery (retry). Error boundaries use React hooks and event handlers, which only work in Client Components, so it must be marked `"use client"`.
+
+**Which of your files are Client Components, and why?**
+
+`app/projects/ProjectSearch.tsx` and `app/projects/[slug]/favorite-button.tsx` are Client Components because they use React state (`useState`) and event handlers (`onChange`, `onClick`), which only work in the browser.
+
+**Why is your /projects page not a Client Component?**
+
+`app/projects/page.tsx` is a Server Component because it only needs to read data and render HTML on the server. It does not use any browser APIs or interactive state, so keeping it on the server avoids sending unnecessary JavaScript to the client.
+
+**How does the list get from the server page to the search box?**
+
+The server page imports the `projects` array from `lib/projects.ts` and passes it as a plain data prop to the `ProjectSearch` Client Component. The client component then filters that data locally using `useState` for the search input.
